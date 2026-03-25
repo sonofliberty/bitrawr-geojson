@@ -594,6 +594,114 @@
           22.296532
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Big Pig BBQ & Beer",
+        "description": "BitcoinVN Bitcoin ATM — American-style BBQ restaurant near Tan Son Nhat Airport",
+        "address": "46 Truong Son, Phuong 2, Tan Binh\nHo Chi Minh City 70000\nVietnam",
+        "hours": "Every day: 10:30 am – 11:30 pm",
+        "phone_number": "84 28 3547 4034",
+        "website": "https://bigpig.vn"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.665037,
+          10.809970
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Capone's Chicago Pizza",
+        "description": "BitcoinVN Bitcoin ATM — Authentic Chicago deep-dish pizza & street food",
+        "address": "8/3 Duong so 49B, Thao Dien, Quan 2\nHo Chi Minh City\nVietnam",
+        "hours": "Every day: 11:00 am – 11:00 pm",
+        "phone_number": "84 33 878 7459",
+        "website": "https://www.caponessaigon.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.728549,
+          10.801933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Green Box",
+        "description": "BitcoinVN Bitcoin ATM — Healthy food, poke-style & Vietnamese fusion",
+        "address": "6 Le Van Mien, Thao Dien, Quan 2\nHo Chi Minh City 71107\nVietnam",
+        "hours": "Every day: 8:00 am – 12:00 am",
+        "phone_number": "84 79 507 0010",
+        "website": "https://www.facebook.com/thegreenboxvn"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.732182,
+          10.804755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Italiani's Pizza (Ben Thanh)",
+        "description": "BitcoinVN Bitcoin ATM — Italian restaurant, wood-fired pizza & pasta",
+        "address": "46 Nguyen Thai Binh, Ben Thanh, Quan 1\nHo Chi Minh City\nVietnam",
+        "hours": "Every day: 11:00 am – 11:30 pm",
+        "phone_number": "84 96 887 4992",
+        "website": "https://italianis.vn"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.698434,
+          10.768031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Italiani's Pizza (Han Thuyen)",
+        "description": "BitcoinVN Bitcoin ATM — Italian restaurant, wood-fired pizza & pasta",
+        "address": "17 Han Thuyen, Ben Nghe, Quan 1\nHo Chi Minh City\nVietnam",
+        "hours": "Every day: 11:00 am – 9:45 pm",
+        "phone_number": "84 90 145 3194",
+        "website": "https://italianis.vn"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.698183,
+          10.778838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Surf Hostel",
+        "description": "BitcoinVN Bitcoin ATM — Surf school and hostel",
+        "address": "160/22/20 Hoang Hoa Tham, Phuong 9\nVung Tau\nVietnam",
+        "hours": "Every day: 8:00 am – 10:00 pm",
+        "phone_number": "84 92 632 8243",
+        "website": "https://www.instagram.com/vungtauhostel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.086359,
+          10.333494
+        ]
+      }
     }
   ]
 }
